@@ -6,7 +6,9 @@ In order to build and run SWAGD, certain software must exist on the system and p
 3. GDAL 1.11.1 x64
 
 ### Java 1.8 JDK x64
-Download Java 1.8 from the following page: http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html.  Set your JAVA_HOME environment variable appropriately.  Alternatively, install oracle-java8-installer if available from your standard package repository mechanism (apt-get, pacman, etc).
+* Download Java 1.8 from the following page: http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html.
+* Set your JAVA_HOME environment variable appropriately.
+* Alternatively, install oracle-java8-installer if available from your standard package repository mechanism (apt-get, pacman, etc).
 
 Later versions of Java have not yet been tested.
 
