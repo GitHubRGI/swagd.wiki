@@ -4,6 +4,7 @@ In order to build and run SWAGD, certain software must exist on the system and p
 1. Java 1.8 JDK x64
 2. Eclipse x64 EE (Maven support)
 3. GDAL 1.11.1 x64
+4. Maven 3
 
 ### Java 1.8 JDK x64
 * Download Java 1.8 from the following page: http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html.
