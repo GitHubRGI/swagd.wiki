@@ -6,7 +6,7 @@ From    | To       | NanoSeconds | Seconds     | EPSG from | EPSG to | Total Til
 GeoTIFF |TMS       |156723413705 | 156.7234137 | 4326      | 4326    | 1028        | 6.55932624
 GeoTIFF |GeoPackage|162380679703 | 162.3806797 | 4326      | 4326    | 1028        | 6.33080242
 GeoTIFF |TMS       |398802460612 | 398.8024606 | 4326      | 3857    | 659         | 1.652447176
-GeoTIFF |GeoPackage|404672834136 | 404.6728341 | 4326      | 4326    | 659         | 1.628476004
+GeoTIFF |GeoPackage|404672834136 | 404.6728341 | 4326      | 3857    | 659         | 1.628476004
 
 ###Packaging
 From      | To       | NanoSeconds | Seconds     | EPSG from | EPSG to | Total Tiles | Tiles Per Second 
