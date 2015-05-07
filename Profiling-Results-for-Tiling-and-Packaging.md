@@ -3,16 +3,16 @@
 ###Tiling
 From    | To       | NanoSeconds | Seconds     | EPSG from | EPSG to | Total Tiles | Tiles Per Second
 --------|----------|-------------|-------------|-----------|---------|-------------|----------------
-GeoTIFF |TMS       |176743294092 |             | 3857      | 3857    | 1028        | 
-GeoTIFF |GeoPackage|             |             | 3857      | 3857    | 1028        | 
+GeoTIFF |TMS       |175722773312 | 175.7227733 | 3857      | 3857    | 659         | 3.750225355
+GeoTIFF |GeoPackage|177319071557 | 177.3190716 | 3857      | 3857    | 659         | 3.716464305
 GeoTIFF |TMS       |398802460612 | 398.8024606 | 4326      | 3857    | 659         | 1.652447176
 GeoTIFF |GeoPackage|404672834136 | 404.6728341 | 4326      | 3857    | 659         | 1.628476004
 
 ###Packaging
 From      | To       | NanoSeconds | Seconds     | EPSG from | EPSG to | Total Tiles | Tiles Per Second 
 ----------|----------|-------------|-------------|-----------|---------|-------------|------------------
-TMS       |GeoPackage|251742059785 | 251.7420598 | 3857      | 4326    | 7730        | 30.70603302
-GeoPackage|TMS       |217005020962 | 217.005021  | 3857      | 4326    | 7730        | 35.62129561
+TMS       |GeoPackage|251742059785 | 251.7420598 | 3857      | 3857    | 7730        | 30.70603302
+GeoPackage|TMS       |217005020962 | 217.005021  | 3857      | 3857    | 7730        | 35.62129561
 
 ##Hardware Specifications from Profiling
 * **Processor:**             Intel(R) Core(TM) i7-2720QM CPU @ 2.20GHz
