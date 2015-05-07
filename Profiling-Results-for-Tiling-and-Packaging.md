@@ -33,7 +33,7 @@ GeoPackage|TMS       |217005020962 | 217.005021  | 3857      | 4326    | 7730   
    Random Read 4KiB (Q= 1,T= 1) :    11.401 MB/s [  2783.4 IOPS]	
   Random Write 4KiB (Q= 1,T= 1) :    28.503 MB/s [  6958.7 IOPS]	
 	
-  Test : 1024 MiB [C: 53.4% (124.7/233.4 GiB)] (x3)	
+  Test : 1024 MiB C: 53.4% (124.7/233.4 GiB) (x3)	
   Date : 2015/05/06 13:28:04	
-    OS : Windows 7 Professional SP1 [6.1 Build 7601] (x64)	
+    OS : Windows 7 Professional SP1 6.1 Build 7601 (x64)	
 
