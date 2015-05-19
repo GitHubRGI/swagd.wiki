@@ -41,3 +41,4 @@ In Eclipse, follow these steps to ensure proper environment variables are set:
 * If you receive errors regarding inproper coordinate conversion or missing files when trying to reproject imagery, then this means the GDAL_DATA variable is not properly set.
 * If you recieve an error saying that AutoCreateWarpedVRT return null, this means the GDAL folder is not seen on the path variable.  This folder contains necessary .so files for the GDAL JAR to perform correctly.
 * Whenever you make environment/path changes in either Eclipse or on the Windows system, be sure to close all relevant applications before attempting to run/debug again.  When in doubt, just restart the system.
+* If receiving a Jacoco error that states "Plugin execution not covered by lifecycle configuration" in eclipse, go to Window->Preferences->Maven->Errors/Warnings, and change the default value for "Plugin execution not covered by lifecycle configuration" to Ignore.
