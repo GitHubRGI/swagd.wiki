@@ -7,7 +7,7 @@ In Eclipse, navigate to Window -> Preferences -> Java -> Compiler -> Errors/Warn
 * _Boxing and unboxing conversions (Ignore)_
 * _'switch' case fall-through (Ignore)_
 * _Forbidden reference (acess rules) (_ __Error__ _)_
-* _Include 'assert' in null analysis (Unchecked)_\
+* _Include 'assert' in null analysis (Unchecked)_
 * _Enable annotation-based null analysis (Unchecked)_
 
 ## Save actions
