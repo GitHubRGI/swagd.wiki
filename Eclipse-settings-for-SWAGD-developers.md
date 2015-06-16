@@ -1,4 +1,4 @@
-## Eclipse compiler warning / error settings
+## Compiler warning / error settings
 
 In Eclipse, navigate to Window -> Preferences -> Java -> Compiler -> Errors/Warnings and set all options to "Warning" __except__ for the following:
 
@@ -10,7 +10,7 @@ In Eclipse, navigate to Window -> Preferences -> Java -> Compiler -> Errors/Warn
 * _Include 'assert' in null analysis (Unchecked)_\
 * _Enable annotation-based null analysis (Unchecked)_
 
-## Eclipse save actions
+## Save actions
 
 In Eclipse, navigate to Window -> Preferences -> Java -> Editor -> Save Actions and ensure "Perform the selected actions on save" is checked, along with "Organize Imports" and "Additional Actions."  Then click on the "Configure" button which will bring up a new window of save actions.  Ensure the following options are checked:
 
