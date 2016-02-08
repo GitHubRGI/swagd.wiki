@@ -1,3 +1,6 @@
+# These instructions are currently deprecated
+
+
 ## How to run a Coverity Scan
 
 ### Steps
