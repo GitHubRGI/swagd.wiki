@@ -31,7 +31,7 @@ In Eclipse, follow these steps to ensure proper environment variables are set:
 2. Choose the proper Debug Configuration for RGISuite (running com.rgi.suite.GeoSuite as a Java Application)
 3. Click on the Environment tab
 4. Click the new button to make a new environment variable for GDAL_DATA, and give it a value of the folder where SWAGD/RGISuite/lib/data resides
-5. Click the new button to make a new environment variable for PATH, and give it the value of the folder where SWAGD/RGISuite/lib resides *AND ALSO* the folder where GDAL is installed (C:\Program Files\GDAL).
+5. Click the new button to make a new environment variable for PATH, and give it the value of the folder where GDAL is installed (C:\Program Files\GDAL).
 6. Ensure the radio button for "Append environment to native environment" is selected.
 7. Click the Apply button then close the window
 8. Restart eclipse to ensure changes have taken effect
